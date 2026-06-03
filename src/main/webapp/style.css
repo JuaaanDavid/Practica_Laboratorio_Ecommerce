@@ -1,0 +1,80 @@
+@charset "UTF-8";
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header, footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #198754;
+    color: #fff;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 1rem;
+}
+
+footer li {
+    list-style: none;
+    font: bold 14px verdana;
+    padding: 10px;
+    display: inline-block;
+}
+
+article {
+    text-align: center;
+}
+
+.content {
+    display: flex;
+}
+
+/* Media Query para dispositivos móviles */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    main {
+        padding: 0;
+    }
+}
+
+/* Para productos.jsp*/
+#products {
+    display: flex;
+    justify-content: space-around;
+}
+
+.producto {
+    max-width: 250px;
+    max-height: 250px;
+}
+/*Para el footer*/
+footer a {
+    color: #fff;
+    text-decoration: none;
+}
+/*Para la barra de navegacion*/
+nav {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 15px 0;
+    margin-bottom: 20px;
+}
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold; 
+    padding: 10px 20px;
+}
+nav a:hover, nav a.active {
+    color: #198754;
+}
